@@ -1,0 +1,1701 @@
+[32m2025-10-10 23:53:08.357[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m352[0m - [1m============================================================[0m
+[32m2025-10-10 23:53:08.362[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m353[0m - [1mNFL GAME PREDICTION SYSTEM[0m
+[32m2025-10-10 23:53:08.363[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m354[0m - [1m============================================================[0m
+[32m2025-10-10 23:53:08.363[0m | [1mINFO    [0m | [36m__main__[0m:[36mload_model[0m:[36m19[0m - [1mLoading model from models/best_model_XGBoost.pkl...[0m
+[32m2025-10-10 23:53:16.507[0m | [32m[1mSUCCESS [0m | [36m__main__[0m:[36mload_model[0m:[36m21[0m - [32m[1mModel loaded successfully[0m
+[32m2025-10-10 23:53:16.508[0m | [1mINFO    [0m | [36m__main__[0m:[36mcalculate_elo_ratings[0m:[36m44[0m - [1mCalculating current ELO ratings...[0m
+[32m2025-10-10 23:53:16.902[0m | [32m[1mSUCCESS [0m | [36m__main__[0m:[36mcalculate_elo_ratings[0m:[36m69[0m - [32m[1mELO ratings calculated for 32 teams[0m
+[32m2025-10-10 23:53:16.917[0m | [1mINFO    [0m | [36m__main__[0m:[36mget_upcoming_games[0m:[36m27[0m - [1mFetching upcoming games...[0m
+[32m2025-10-10 23:53:16.937[0m | [1mINFO    [0m | [36m__main__[0m:[36mget_upcoming_games[0m:[36m38[0m - [1mFound 193 upcoming games[0m
+[32m2025-10-10 23:53:16.938[0m | [1mINFO    [0m | [36m__main__[0m:[36mpredict_games[0m:[36m194[0m - [1mGenerating predictions...[0m
+[32m2025-10-10 23:53:23.682[0m | [32m[1mSUCCESS [0m | [36m__main__[0m:[36mpredict_games[0m:[36m263[0m - [32m[1mGenerated 193 predictions[0m
+
+========================================================================================================================
+NFL GAME PREDICTIONS
+========================================================================================================================
+
+Sun, Oct 12, 2025 - Week 6
+NE (3-2) @ NO (1-4)
+  Spread: -3.5
+  ELO: NE 1404 vs NO 1403
+  PREDICTION: NE wins (98.5% confidence)
+  Win Probability: NE 98.5% | NO 1.5%
+  Predicted Score: NE 22.8 - NO 19.2
+
+Sun, Oct 12, 2025 - Week 6
+LAC (3-2) @ MIA (1-4)
+  Spread: -4.5
+  ELO: LAC 1508 vs MIA 1479
+  PREDICTION: LAC wins (98.0% confidence)
+  Win Probability: LAC 98.0% | MIA 2.0%
+  Predicted Score: LAC 23.2 - MIA 18.8
+
+Sun, Oct 12, 2025 - Week 6
+DET (4-1) @ KC (2-3)
+  Spread: 2.5
+  ELO: DET 1642 vs KC 1685
+  PREDICTION: DET wins (97.8% confidence)
+  Win Probability: DET 97.8% | KC 2.2%
+  Predicted Score: DET 19.8 - KC 22.2
+
+Sun, Oct 12, 2025 - Week 6
+SEA (3-2) @ JAX (4-1)
+  Spread: -1.5
+  ELO: SEA 1534 vs JAX 1447
+  PREDICTION: JAX wins (97.8% confidence)
+  Win Probability: SEA 2.2% | JAX 97.8%
+  Predicted Score: SEA 21.8 - JAX 20.2
+
+Sun, Oct 12, 2025 - Week 6
+ARI (2-3) @ IND (4-1)
+  Spread: 7.0
+  ELO: ARI 1410 vs IND 1482
+  PREDICTION: IND wins (97.4% confidence)
+  Win Probability: ARI 2.6% | IND 97.4%
+  Predicted Score: ARI 17.5 - IND 24.5
+
+Sun, Oct 12, 2025 - Week 6
+CLE (1-4) @ PIT (3-1)
+  Spread: 5.5
+  ELO: CLE 1420 vs PIT 1557
+  PREDICTION: PIT wins (97.0% confidence)
+  Win Probability: CLE 3.0% | PIT 97.0%
+  Predicted Score: CLE 18.2 - PIT 23.8
+
+Sun, Oct 12, 2025 - Week 6
+LA (3-2) @ BAL (1-4)
+  Spread: -7.0
+  ELO: LA 1555 vs BAL 1580
+  PREDICTION: LA wins (92.9% confidence)
+  Win Probability: LA 92.9% | BAL 7.1%
+  Predicted Score: LA 24.5 - BAL 17.5
+
+Sun, Oct 12, 2025 - Week 6
+DEN (3-2) @ NYJ (0-5)
+  Spread: -7.5
+  ELO: DEN 1509 vs NYJ 1368
+  PREDICTION: DEN wins (88.2% confidence)
+  Win Probability: DEN 88.2% | NYJ 11.8%
+  Predicted Score: DEN 24.8 - NYJ 17.2
+
+Sun, Oct 12, 2025 - Week 6
+CIN (2-3) @ GB (2-1)
+  Spread: 14.5
+  ELO: CIN 1562 vs GB 1562
+  PREDICTION: GB wins (86.8% confidence)
+  Win Probability: CIN 13.2% | GB 86.8%
+  Predicted Score: CIN 13.8 - GB 28.2
+
+Sun, Oct 12, 2025 - Week 6
+DAL (2-2) @ CAR (2-3)
+  Spread: -3.0
+  ELO: DAL 1535 vs CAR 1350
+  PREDICTION: CAR wins (78.4% confidence)
+  Win Probability: DAL 21.6% | CAR 78.4%
+  Predicted Score: DAL 22.5 - CAR 19.5
+
+Sun, Oct 12, 2025 - Week 6
+SF (4-1) @ TB (4-1)
+  Spread: 3.5
+  ELO: SF 1571 vs TB 1549
+  PREDICTION: SF wins (74.5% confidence)
+  Win Probability: SF 74.5% | TB 25.5%
+  Predicted Score: SF 19.2 - TB 22.8
+
+Sun, Oct 12, 2025 - Week 6
+TEN (1-4) @ LV (1-4)
+  Spread: 4.5
+  ELO: TEN 1356 vs LV 1393
+  PREDICTION: LV wins (55.0% confidence)
+  Win Probability: TEN 45.0% | LV 55.0%
+  Predicted Score: TEN 18.8 - LV 23.2
+
+Mon, Oct 13, 2025 - Week 6
+CHI (2-2) @ WAS (3-2)
+  Spread: 4.5
+  ELO: CHI 1390 vs WAS 1533
+  PREDICTION: WAS wins (66.9% confidence)
+  Win Probability: CHI 33.1% | WAS 66.9%
+  Predicted Score: CHI 18.8 - WAS 23.2
+
+Mon, Oct 13, 2025 - Week 6
+BUF (4-1) @ ATL (2-2)
+  Spread: -4.5
+  ELO: BUF 1649 vs ATL 1443
+  PREDICTION: BUF wins (61.9% confidence)
+  Win Probability: BUF 61.9% | ATL 38.1%
+  Predicted Score: BUF 23.2 - ATL 18.8
+
+Thu, Oct 16, 2025 - Week 7
+PIT (3-1) @ CIN (2-3)
+  Spread: -4.5
+  ELO: PIT 1557 vs CIN 1562
+  PREDICTION: PIT wins (94.3% confidence)
+  Win Probability: PIT 94.3% | CIN 5.7%
+  Predicted Score: PIT 23.2 - CIN 18.8
+
+Sun, Oct 19, 2025 - Week 7
+LA (3-2) @ JAX (4-1)
+  Spread: -3.5
+  ELO: LA 1555 vs JAX 1447
+  PREDICTION: JAX wins (97.5% confidence)
+  Win Probability: LA 2.5% | JAX 97.5%
+  Predicted Score: LA 22.8 - JAX 19.2
+
+Sun, Oct 19, 2025 - Week 7
+NO (1-4) @ CHI (2-2)
+  Spread: 6.0
+  ELO: NO 1403 vs CHI 1390
+  PREDICTION: CHI wins (96.3% confidence)
+  Win Probability: NO 3.7% | CHI 96.3%
+  Predicted Score: NO 18.0 - CHI 24.0
+
+Sun, Oct 19, 2025 - Week 7
+IND (4-1) @ LAC (3-2)
+  Spread: 1.5
+  ELO: IND 1482 vs LAC 1508
+  PREDICTION: IND wins (95.9% confidence)
+  Win Probability: IND 95.9% | LAC 4.1%
+  Predicted Score: IND 20.2 - LAC 21.8
+
+Sun, Oct 19, 2025 - Week 7
+NE (3-2) @ TEN (1-4)
+  Spread: -6.0
+  ELO: NE 1404 vs TEN 1356
+  PREDICTION: NE wins (95.1% confidence)
+  Win Probability: NE 95.1% | TEN 4.9%
+  Predicted Score: NE 24.0 - TEN 18.0
+
+Sun, Oct 19, 2025 - Week 7
+ATL (2-2) @ SF (4-1)
+  Spread: 4.5
+  ELO: ATL 1443 vs SF 1571
+  PREDICTION: SF wins (94.8% confidence)
+  Win Probability: ATL 5.2% | SF 94.8%
+  Predicted Score: ATL 18.8 - SF 23.2
+
+Sun, Oct 19, 2025 - Week 7
+NYG (2-4) @ DEN (3-2)
+  Spread: 7.5
+  ELO: NYG 1389 vs DEN 1509
+  PREDICTION: DEN wins (92.9% confidence)
+  Win Probability: NYG 7.1% | DEN 92.9%
+  Predicted Score: NYG 17.2 - DEN 24.8
+
+Sun, Oct 19, 2025 - Week 7
+CAR (2-3) @ NYJ (0-5)
+  Spread: 2.5
+  ELO: CAR 1350 vs NYJ 1368
+  PREDICTION: CAR wins (92.3% confidence)
+  Win Probability: CAR 92.3% | NYJ 7.7%
+  Predicted Score: CAR 19.8 - NYJ 22.2
+
+Sun, Oct 19, 2025 - Week 7
+LV (1-4) @ KC (2-3)
+  Spread: 10.5
+  ELO: LV 1393 vs KC 1685
+  PREDICTION: KC wins (86.9% confidence)
+  Win Probability: LV 13.1% | KC 86.9%
+  Predicted Score: LV 15.8 - KC 26.2
+
+Sun, Oct 19, 2025 - Week 7
+PHI (4-2) @ MIN (3-2)
+  Spread: -1.5
+  ELO: PHI 1668 vs MIN 1580
+  PREDICTION: MIN wins (83.7% confidence)
+  Win Probability: PHI 16.3% | MIN 83.7%
+  Predicted Score: PHI 21.8 - MIN 20.2
+
+Sun, Oct 19, 2025 - Week 7
+WAS (3-2) @ DAL (2-2)
+  Spread: -2.5
+  ELO: WAS 1533 vs DAL 1535
+  PREDICTION: WAS wins (80.6% confidence)
+  Win Probability: WAS 80.6% | DAL 19.4%
+  Predicted Score: WAS 22.2 - DAL 19.8
+
+Sun, Oct 19, 2025 - Week 7
+MIA (1-4) @ CLE (1-4)
+  Spread: 2.5
+  ELO: MIA 1479 vs CLE 1420
+  PREDICTION: CLE wins (79.7% confidence)
+  Win Probability: MIA 20.3% | CLE 79.7%
+  Predicted Score: MIA 19.8 - CLE 22.2
+
+Sun, Oct 19, 2025 - Week 7
+GB (2-1) @ ARI (2-3)
+  Spread: -5.5
+  ELO: GB 1562 vs ARI 1410
+  PREDICTION: ARI wins (59.4% confidence)
+  Win Probability: GB 40.6% | ARI 59.4%
+  Predicted Score: GB 23.8 - ARI 18.2
+
+Mon, Oct 20, 2025 - Week 7
+HOU (2-3) @ SEA (3-2)
+  Spread: 2.5
+  ELO: HOU 1485 vs SEA 1534
+  PREDICTION: SEA wins (84.0% confidence)
+  Win Probability: HOU 16.0% | SEA 84.0%
+  Predicted Score: HOU 19.8 - SEA 22.2
+
+Mon, Oct 20, 2025 - Week 7
+TB (4-1) @ DET (4-1)
+  Spread: 4.5
+  ELO: TB 1549 vs DET 1642
+  PREDICTION: TB wins (51.4% confidence)
+  Win Probability: TB 51.4% | DET 48.6%
+  Predicted Score: TB 18.8 - DET 23.2
+
+Thu, Oct 23, 2025 - Week 8
+MIN (3-2) @ LAC (3-2)
+  Spread: nan
+  ELO: MIN 1580 vs LAC 1508
+  PREDICTION: LAC wins (70.0% confidence)
+  Win Probability: MIN 30.0% | LAC 70.0%
+  Predicted Score: MIN 21.0 - LAC 21.0
+
+Sun, Oct 26, 2025 - Week 8
+TEN (1-4) @ IND (4-1)
+  Spread: nan
+  ELO: TEN 1356 vs IND 1482
+  PREDICTION: IND wins (99.3% confidence)
+  Win Probability: TEN 0.7% | IND 99.3%
+  Predicted Score: TEN 21.0 - IND 21.0
+
+Sun, Oct 26, 2025 - Week 8
+CLE (1-4) @ NE (3-2)
+  Spread: nan
+  ELO: CLE 1420 vs NE 1404
+  PREDICTION: NE wins (99.3% confidence)
+  Win Probability: CLE 0.7% | NE 99.3%
+  Predicted Score: CLE 21.0 - NE 21.0
+
+Sun, Oct 26, 2025 - Week 8
+MIA (1-4) @ ATL (2-2)
+  Spread: nan
+  ELO: MIA 1479 vs ATL 1443
+  PREDICTION: ATL wins (97.1% confidence)
+  Win Probability: MIA 2.9% | ATL 97.1%
+  Predicted Score: MIA 21.0 - ATL 21.0
+
+Sun, Oct 26, 2025 - Week 8
+CHI (2-2) @ BAL (1-4)
+  Spread: nan
+  ELO: CHI 1390 vs BAL 1580
+  PREDICTION: CHI wins (97.1% confidence)
+  Win Probability: CHI 97.1% | BAL 2.9%
+  Predicted Score: CHI 21.0 - BAL 21.0
+
+Sun, Oct 26, 2025 - Week 8
+NYG (2-4) @ PHI (4-2)
+  Spread: nan
+  ELO: NYG 1389 vs PHI 1668
+  PREDICTION: PHI wins (95.9% confidence)
+  Win Probability: NYG 4.1% | PHI 95.9%
+  Predicted Score: NYG 21.0 - PHI 21.0
+
+Sun, Oct 26, 2025 - Week 8
+TB (4-1) @ NO (1-4)
+  Spread: nan
+  ELO: TB 1549 vs NO 1403
+  PREDICTION: TB wins (92.6% confidence)
+  Win Probability: TB 92.6% | NO 7.4%
+  Predicted Score: TB 21.0 - NO 21.0
+
+Sun, Oct 26, 2025 - Week 8
+SF (4-1) @ HOU (2-3)
+  Spread: nan
+  ELO: SF 1571 vs HOU 1485
+  PREDICTION: SF wins (86.0% confidence)
+  Win Probability: SF 86.0% | HOU 14.0%
+  Predicted Score: SF 21.0 - HOU 21.0
+
+Sun, Oct 26, 2025 - Week 8
+NYJ (0-5) @ CIN (2-3)
+  Spread: nan
+  ELO: NYJ 1368 vs CIN 1562
+  PREDICTION: CIN wins (81.2% confidence)
+  Win Probability: NYJ 18.8% | CIN 81.2%
+  Predicted Score: NYJ 21.0 - CIN 21.0
+
+Sun, Oct 26, 2025 - Week 8
+DAL (2-2) @ DEN (3-2)
+  Spread: nan
+  ELO: DAL 1535 vs DEN 1509
+  PREDICTION: DEN wins (81.0% confidence)
+  Win Probability: DAL 19.0% | DEN 81.0%
+  Predicted Score: DAL 21.0 - DEN 21.0
+
+Sun, Oct 26, 2025 - Week 8
+BUF (4-1) @ CAR (2-3)
+  Spread: nan
+  ELO: BUF 1649 vs CAR 1350
+  PREDICTION: BUF wins (69.6% confidence)
+  Win Probability: BUF 69.6% | CAR 30.4%
+  Predicted Score: BUF 21.0 - CAR 21.0
+
+Sun, Oct 26, 2025 - Week 8
+GB (2-1) @ PIT (3-1)
+  Spread: nan
+  ELO: GB 1562 vs PIT 1557
+  PREDICTION: PIT wins (64.5% confidence)
+  Win Probability: GB 35.5% | PIT 64.5%
+  Predicted Score: GB 21.0 - PIT 21.0
+
+Mon, Oct 27, 2025 - Week 8
+WAS (3-2) @ KC (2-3)
+  Spread: nan
+  ELO: WAS 1533 vs KC 1685
+  PREDICTION: WAS wins (87.4% confidence)
+  Win Probability: WAS 87.4% | KC 12.6%
+  Predicted Score: WAS 21.0 - KC 21.0
+
+Thu, Oct 30, 2025 - Week 9
+BAL (1-4) @ MIA (1-4)
+  Spread: nan
+  ELO: BAL 1580 vs MIA 1479
+  PREDICTION: MIA wins (87.3% confidence)
+  Win Probability: BAL 12.7% | MIA 87.3%
+  Predicted Score: BAL 21.0 - MIA 21.0
+
+Sun, Nov 02, 2025 - Week 9
+JAX (4-1) @ LV (1-4)
+  Spread: nan
+  ELO: JAX 1447 vs LV 1393
+  PREDICTION: JAX wins (99.2% confidence)
+  Win Probability: JAX 99.2% | LV 0.8%
+  Predicted Score: JAX 21.0 - LV 21.0
+
+Sun, Nov 02, 2025 - Week 9
+KC (2-3) @ BUF (4-1)
+  Spread: nan
+  ELO: KC 1685 vs BUF 1649
+  PREDICTION: BUF wins (98.8% confidence)
+  Win Probability: KC 1.2% | BUF 98.8%
+  Predicted Score: KC 21.0 - BUF 21.0
+
+Sun, Nov 02, 2025 - Week 9
+NO (1-4) @ LA (3-2)
+  Spread: nan
+  ELO: NO 1403 vs LA 1555
+  PREDICTION: LA wins (97.6% confidence)
+  Win Probability: NO 2.4% | LA 97.6%
+  Predicted Score: NO 21.0 - LA 21.0
+
+Sun, Nov 02, 2025 - Week 9
+ATL (2-2) @ NE (3-2)
+  Spread: nan
+  ELO: ATL 1443 vs NE 1404
+  PREDICTION: NE wins (95.4% confidence)
+  Win Probability: ATL 4.6% | NE 95.4%
+  Predicted Score: ATL 21.0 - NE 21.0
+
+Sun, Nov 02, 2025 - Week 9
+MIN (3-2) @ DET (4-1)
+  Spread: nan
+  ELO: MIN 1580 vs DET 1642
+  PREDICTION: DET wins (92.5% confidence)
+  Win Probability: MIN 7.5% | DET 92.5%
+  Predicted Score: MIN 21.0 - DET 21.0
+
+Sun, Nov 02, 2025 - Week 9
+DEN (3-2) @ HOU (2-3)
+  Spread: nan
+  ELO: DEN 1509 vs HOU 1485
+  PREDICTION: DEN wins (92.0% confidence)
+  Win Probability: DEN 92.0% | HOU 8.0%
+  Predicted Score: DEN 21.0 - HOU 21.0
+
+Sun, Nov 02, 2025 - Week 9
+CHI (2-2) @ CIN (2-3)
+  Spread: nan
+  ELO: CHI 1390 vs CIN 1562
+  PREDICTION: CHI wins (90.1% confidence)
+  Win Probability: CHI 90.1% | CIN 9.9%
+  Predicted Score: CHI 21.0 - CIN 21.0
+
+Sun, Nov 02, 2025 - Week 9
+LAC (3-2) @ TEN (1-4)
+  Spread: nan
+  ELO: LAC 1508 vs TEN 1356
+  PREDICTION: LAC wins (89.9% confidence)
+  Win Probability: LAC 89.9% | TEN 10.1%
+  Predicted Score: LAC 21.0 - TEN 21.0
+
+Sun, Nov 02, 2025 - Week 9
+IND (4-1) @ PIT (3-1)
+  Spread: nan
+  ELO: IND 1482 vs PIT 1557
+  PREDICTION: IND wins (88.6% confidence)
+  Win Probability: IND 88.6% | PIT 11.4%
+  Predicted Score: IND 21.0 - PIT 21.0
+
+Sun, Nov 02, 2025 - Week 9
+CAR (2-3) @ GB (2-1)
+  Spread: nan
+  ELO: CAR 1350 vs GB 1562
+  PREDICTION: GB wins (81.2% confidence)
+  Win Probability: CAR 18.8% | GB 81.2%
+  Predicted Score: CAR 21.0 - GB 21.0
+
+Sun, Nov 02, 2025 - Week 9
+SF (4-1) @ NYG (2-4)
+  Spread: nan
+  ELO: SF 1571 vs NYG 1389
+  PREDICTION: SF wins (70.3% confidence)
+  Win Probability: SF 70.3% | NYG 29.7%
+  Predicted Score: SF 21.0 - NYG 21.0
+
+Sun, Nov 02, 2025 - Week 9
+SEA (3-2) @ WAS (3-2)
+  Spread: nan
+  ELO: SEA 1534 vs WAS 1533
+  PREDICTION: WAS wins (56.8% confidence)
+  Win Probability: SEA 43.2% | WAS 56.8%
+  Predicted Score: SEA 21.0 - WAS 21.0
+
+Mon, Nov 03, 2025 - Week 9
+ARI (2-3) @ DAL (2-2)
+  Spread: nan
+  ELO: ARI 1410 vs DAL 1535
+  PREDICTION: DAL wins (56.1% confidence)
+  Win Probability: ARI 43.9% | DAL 56.1%
+  Predicted Score: ARI 21.0 - DAL 21.0
+
+Thu, Nov 06, 2025 - Week 10
+LV (1-4) @ DEN (3-2)
+  Spread: nan
+  ELO: LV 1393 vs DEN 1509
+  PREDICTION: DEN wins (98.0% confidence)
+  Win Probability: LV 2.0% | DEN 98.0%
+  Predicted Score: LV 21.0 - DEN 21.0
+
+Sun, Nov 09, 2025 - Week 10
+BAL (1-4) @ MIN (3-2)
+  Spread: nan
+  ELO: BAL 1580 vs MIN 1580
+  PREDICTION: MIN wins (99.4% confidence)
+  Win Probability: BAL 0.6% | MIN 99.4%
+  Predicted Score: BAL 21.0 - MIN 21.0
+
+Sun, Nov 09, 2025 - Week 10
+JAX (4-1) @ HOU (2-3)
+  Spread: nan
+  ELO: JAX 1447 vs HOU 1485
+  PREDICTION: JAX wins (98.7% confidence)
+  Win Probability: JAX 98.7% | HOU 1.3%
+  Predicted Score: JAX 21.0 - HOU 21.0
+
+Sun, Nov 09, 2025 - Week 10
+ATL (2-2) @ IND (4-1)
+  Spread: nan
+  ELO: ATL 1443 vs IND 1482
+  PREDICTION: IND wins (98.5% confidence)
+  Win Probability: ATL 1.5% | IND 98.5%
+  Predicted Score: ATL 21.0 - IND 21.0
+
+Sun, Nov 09, 2025 - Week 10
+NO (1-4) @ CAR (2-3)
+  Spread: nan
+  ELO: NO 1403 vs CAR 1350
+  PREDICTION: CAR wins (94.8% confidence)
+  Win Probability: NO 5.2% | CAR 94.8%
+  Predicted Score: NO 21.0 - CAR 21.0
+
+Sun, Nov 09, 2025 - Week 10
+NYG (2-4) @ CHI (2-2)
+  Spread: nan
+  ELO: NYG 1389 vs CHI 1390
+  PREDICTION: CHI wins (92.1% confidence)
+  Win Probability: NYG 7.9% | CHI 92.1%
+  Predicted Score: NYG 21.0 - CHI 21.0
+
+Sun, Nov 09, 2025 - Week 10
+BUF (4-1) @ MIA (1-4)
+  Spread: nan
+  ELO: BUF 1649 vs MIA 1479
+  PREDICTION: BUF wins (91.7% confidence)
+  Win Probability: BUF 91.7% | MIA 8.3%
+  Predicted Score: BUF 21.0 - MIA 21.0
+
+Sun, Nov 09, 2025 - Week 10
+LA (3-2) @ SF (4-1)
+  Spread: nan
+  ELO: LA 1555 vs SF 1571
+  PREDICTION: SF wins (90.2% confidence)
+  Win Probability: LA 9.8% | SF 90.2%
+  Predicted Score: LA 21.0 - SF 21.0
+
+Sun, Nov 09, 2025 - Week 10
+ARI (2-3) @ SEA (3-2)
+  Spread: nan
+  ELO: ARI 1410 vs SEA 1534
+  PREDICTION: SEA wins (80.6% confidence)
+  Win Probability: ARI 19.4% | SEA 80.6%
+  Predicted Score: ARI 21.0 - SEA 21.0
+
+Sun, Nov 09, 2025 - Week 10
+PIT (3-1) @ LAC (3-2)
+  Spread: nan
+  ELO: PIT 1557 vs LAC 1508
+  PREDICTION: PIT wins (76.7% confidence)
+  Win Probability: PIT 76.7% | LAC 23.3%
+  Predicted Score: PIT 21.0 - LAC 21.0
+
+Sun, Nov 09, 2025 - Week 10
+NE (3-2) @ TB (4-1)
+  Spread: nan
+  ELO: NE 1404 vs TB 1549
+  PREDICTION: TB wins (71.0% confidence)
+  Win Probability: NE 29.0% | TB 71.0%
+  Predicted Score: NE 21.0 - TB 21.0
+
+Sun, Nov 09, 2025 - Week 10
+DET (4-1) @ WAS (3-2)
+  Spread: nan
+  ELO: DET 1642 vs WAS 1533
+  PREDICTION: DET wins (66.5% confidence)
+  Win Probability: DET 66.5% | WAS 33.5%
+  Predicted Score: DET 21.0 - WAS 21.0
+
+Sun, Nov 09, 2025 - Week 10
+CLE (1-4) @ NYJ (0-5)
+  Spread: nan
+  ELO: CLE 1420 vs NYJ 1368
+  PREDICTION: CLE wins (55.8% confidence)
+  Win Probability: CLE 55.8% | NYJ 44.2%
+  Predicted Score: CLE 21.0 - NYJ 21.0
+
+Mon, Nov 10, 2025 - Week 10
+PHI (4-2) @ GB (2-1)
+  Spread: nan
+  ELO: PHI 1668 vs GB 1562
+  PREDICTION: GB wins (87.3% confidence)
+  Win Probability: PHI 12.7% | GB 87.3%
+  Predicted Score: PHI 21.0 - GB 21.0
+
+Thu, Nov 13, 2025 - Week 11
+NYJ (0-5) @ NE (3-2)
+  Spread: nan
+  ELO: NYJ 1368 vs NE 1404
+  PREDICTION: NE wins (99.5% confidence)
+  Win Probability: NYJ 0.5% | NE 99.5%
+  Predicted Score: NYJ 21.0 - NE 21.0
+
+Sun, Nov 16, 2025 - Week 11
+WAS (3-2) @ MIA (1-4)
+  Spread: nan
+  ELO: WAS 1533 vs MIA 1479
+  PREDICTION: WAS wins (97.8% confidence)
+  Win Probability: WAS 97.8% | MIA 2.2%
+  Predicted Score: WAS 21.0 - MIA 21.0
+
+Sun, Nov 16, 2025 - Week 11
+KC (2-3) @ DEN (3-2)
+  Spread: nan
+  ELO: KC 1685 vs DEN 1509
+  PREDICTION: DEN wins (97.4% confidence)
+  Win Probability: KC 2.6% | DEN 97.4%
+  Predicted Score: KC 21.0 - DEN 21.0
+
+Sun, Nov 16, 2025 - Week 11
+CIN (2-3) @ PIT (3-1)
+  Spread: nan
+  ELO: CIN 1562 vs PIT 1557
+  PREDICTION: PIT wins (97.2% confidence)
+  Win Probability: CIN 2.8% | PIT 97.2%
+  Predicted Score: CIN 21.0 - PIT 21.0
+
+Sun, Nov 16, 2025 - Week 11
+LAC (3-2) @ JAX (4-1)
+  Spread: nan
+  ELO: LAC 1508 vs JAX 1447
+  PREDICTION: JAX wins (96.7% confidence)
+  Win Probability: LAC 3.3% | JAX 96.7%
+  Predicted Score: LAC 21.0 - JAX 21.0
+
+Sun, Nov 16, 2025 - Week 11
+BAL (1-4) @ CLE (1-4)
+  Spread: nan
+  ELO: BAL 1580 vs CLE 1420
+  PREDICTION: CLE wins (93.1% confidence)
+  Win Probability: BAL 6.9% | CLE 93.1%
+  Predicted Score: BAL 21.0 - CLE 21.0
+
+Sun, Nov 16, 2025 - Week 11
+DET (4-1) @ PHI (4-2)
+  Spread: nan
+  ELO: DET 1642 vs PHI 1668
+  PREDICTION: DET wins (86.8% confidence)
+  Win Probability: DET 86.8% | PHI 13.2%
+  Predicted Score: DET 21.0 - PHI 21.0
+
+Sun, Nov 16, 2025 - Week 11
+CHI (2-2) @ MIN (3-2)
+  Spread: nan
+  ELO: CHI 1390 vs MIN 1580
+  PREDICTION: MIN wins (72.7% confidence)
+  Win Probability: CHI 27.3% | MIN 72.7%
+  Predicted Score: CHI 21.0 - MIN 21.0
+
+Sun, Nov 16, 2025 - Week 11
+SF (4-1) @ ARI (2-3)
+  Spread: nan
+  ELO: SF 1571 vs ARI 1410
+  PREDICTION: SF wins (68.5% confidence)
+  Win Probability: SF 68.5% | ARI 31.5%
+  Predicted Score: SF 21.0 - ARI 21.0
+
+Sun, Nov 16, 2025 - Week 11
+CAR (2-3) @ ATL (2-2)
+  Spread: nan
+  ELO: CAR 1350 vs ATL 1443
+  PREDICTION: ATL wins (65.7% confidence)
+  Win Probability: CAR 34.3% | ATL 65.7%
+  Predicted Score: CAR 21.0 - ATL 21.0
+
+Sun, Nov 16, 2025 - Week 11
+HOU (2-3) @ TEN (1-4)
+  Spread: nan
+  ELO: HOU 1485 vs TEN 1356
+  PREDICTION: HOU wins (63.3% confidence)
+  Win Probability: HOU 63.3% | TEN 36.7%
+  Predicted Score: HOU 21.0 - TEN 21.0
+
+Sun, Nov 16, 2025 - Week 11
+TB (4-1) @ BUF (4-1)
+  Spread: nan
+  ELO: TB 1549 vs BUF 1649
+  PREDICTION: TB wins (58.6% confidence)
+  Win Probability: TB 58.6% | BUF 41.4%
+  Predicted Score: TB 21.0 - BUF 21.0
+
+Sun, Nov 16, 2025 - Week 11
+GB (2-1) @ NYG (2-4)
+  Spread: nan
+  ELO: GB 1562 vs NYG 1389
+  PREDICTION: NYG wins (53.8% confidence)
+  Win Probability: GB 46.2% | NYG 53.8%
+  Predicted Score: GB 21.0 - NYG 21.0
+
+Sun, Nov 16, 2025 - Week 11
+SEA (3-2) @ LA (3-2)
+  Spread: nan
+  ELO: SEA 1534 vs LA 1555
+  PREDICTION: LA wins (52.5% confidence)
+  Win Probability: SEA 47.5% | LA 52.5%
+  Predicted Score: SEA 21.0 - LA 21.0
+
+Mon, Nov 17, 2025 - Week 11
+DAL (2-2) @ LV (1-4)
+  Spread: nan
+  ELO: DAL 1535 vs LV 1393
+  PREDICTION: DAL wins (88.7% confidence)
+  Win Probability: DAL 88.7% | LV 11.3%
+  Predicted Score: DAL 21.0 - LV 21.0
+
+Thu, Nov 20, 2025 - Week 12
+BUF (4-1) @ HOU (2-3)
+  Spread: nan
+  ELO: BUF 1649 vs HOU 1485
+  PREDICTION: BUF wins (76.8% confidence)
+  Win Probability: BUF 76.8% | HOU 23.2%
+  Predicted Score: BUF 21.0 - HOU 21.0
+
+Sun, Nov 23, 2025 - Week 12
+IND (4-1) @ KC (2-3)
+  Spread: nan
+  ELO: IND 1482 vs KC 1685
+  PREDICTION: IND wins (99.0% confidence)
+  Win Probability: IND 99.0% | KC 1.0%
+  Predicted Score: IND 21.0 - KC 21.0
+
+Sun, Nov 23, 2025 - Week 12
+NYG (2-4) @ DET (4-1)
+  Spread: nan
+  ELO: NYG 1389 vs DET 1642
+  PREDICTION: DET wins (98.8% confidence)
+  Win Probability: NYG 1.2% | DET 98.8%
+  Predicted Score: NYG 21.0 - DET 21.0
+
+Sun, Nov 23, 2025 - Week 12
+NE (3-2) @ CIN (2-3)
+  Spread: nan
+  ELO: NE 1404 vs CIN 1562
+  PREDICTION: NE wins (98.2% confidence)
+  Win Probability: NE 98.2% | CIN 1.8%
+  Predicted Score: NE 21.0 - CIN 21.0
+
+Sun, Nov 23, 2025 - Week 12
+JAX (4-1) @ ARI (2-3)
+  Spread: nan
+  ELO: JAX 1447 vs ARI 1410
+  PREDICTION: JAX wins (96.7% confidence)
+  Win Probability: JAX 96.7% | ARI 3.3%
+  Predicted Score: JAX 21.0 - ARI 21.0
+
+Sun, Nov 23, 2025 - Week 12
+TB (4-1) @ LA (3-2)
+  Spread: nan
+  ELO: TB 1549 vs LA 1555
+  PREDICTION: TB wins (94.0% confidence)
+  Win Probability: TB 94.0% | LA 6.0%
+  Predicted Score: TB 21.0 - LA 21.0
+
+Sun, Nov 23, 2025 - Week 12
+ATL (2-2) @ NO (1-4)
+  Spread: nan
+  ELO: ATL 1443 vs NO 1403
+  PREDICTION: ATL wins (85.4% confidence)
+  Win Probability: ATL 85.4% | NO 14.6%
+  Predicted Score: ATL 21.0 - NO 21.0
+
+Sun, Nov 23, 2025 - Week 12
+SEA (3-2) @ TEN (1-4)
+  Spread: nan
+  ELO: SEA 1534 vs TEN 1356
+  PREDICTION: SEA wins (77.6% confidence)
+  Win Probability: SEA 77.6% | TEN 22.4%
+  Predicted Score: SEA 21.0 - TEN 21.0
+
+Sun, Nov 23, 2025 - Week 12
+PHI (4-2) @ DAL (2-2)
+  Spread: nan
+  ELO: PHI 1668 vs DAL 1535
+  PREDICTION: DAL wins (74.7% confidence)
+  Win Probability: PHI 25.3% | DAL 74.7%
+  Predicted Score: PHI 21.0 - DAL 21.0
+
+Sun, Nov 23, 2025 - Week 12
+CLE (1-4) @ LV (1-4)
+  Spread: nan
+  ELO: CLE 1420 vs LV 1393
+  PREDICTION: LV wins (69.3% confidence)
+  Win Probability: CLE 30.7% | LV 69.3%
+  Predicted Score: CLE 21.0 - LV 21.0
+
+Sun, Nov 23, 2025 - Week 12
+MIN (3-2) @ GB (2-1)
+  Spread: nan
+  ELO: MIN 1580 vs GB 1562
+  PREDICTION: GB wins (64.6% confidence)
+  Win Probability: MIN 35.4% | GB 64.6%
+  Predicted Score: MIN 21.0 - GB 21.0
+
+Sun, Nov 23, 2025 - Week 12
+NYJ (0-5) @ BAL (1-4)
+  Spread: nan
+  ELO: NYJ 1368 vs BAL 1580
+  PREDICTION: BAL wins (63.2% confidence)
+  Win Probability: NYJ 36.8% | BAL 63.2%
+  Predicted Score: NYJ 21.0 - BAL 21.0
+
+Sun, Nov 23, 2025 - Week 12
+PIT (3-1) @ CHI (2-2)
+  Spread: nan
+  ELO: PIT 1557 vs CHI 1390
+  PREDICTION: PIT wins (50.4% confidence)
+  Win Probability: PIT 50.4% | CHI 49.6%
+  Predicted Score: PIT 21.0 - CHI 21.0
+
+Mon, Nov 24, 2025 - Week 12
+CAR (2-3) @ SF (4-1)
+  Spread: nan
+  ELO: CAR 1350 vs SF 1571
+  PREDICTION: SF wins (94.6% confidence)
+  Win Probability: CAR 5.4% | SF 94.6%
+  Predicted Score: CAR 21.0 - SF 21.0
+
+Thu, Nov 27, 2025 - Week 13
+KC (2-3) @ DAL (2-2)
+  Spread: nan
+  ELO: KC 1685 vs DAL 1535
+  PREDICTION: DAL wins (88.5% confidence)
+  Win Probability: KC 11.5% | DAL 88.5%
+  Predicted Score: KC 21.0 - DAL 21.0
+
+Thu, Nov 27, 2025 - Week 13
+CIN (2-3) @ BAL (1-4)
+  Spread: nan
+  ELO: CIN 1562 vs BAL 1580
+  PREDICTION: CIN wins (88.0% confidence)
+  Win Probability: CIN 88.0% | BAL 12.0%
+  Predicted Score: CIN 21.0 - BAL 21.0
+
+Thu, Nov 27, 2025 - Week 13
+GB (2-1) @ DET (4-1)
+  Spread: nan
+  ELO: GB 1562 vs DET 1642
+  PREDICTION: DET wins (83.7% confidence)
+  Win Probability: GB 16.3% | DET 83.7%
+  Predicted Score: GB 21.0 - DET 21.0
+
+Fri, Nov 28, 2025 - Week 13
+CHI (2-2) @ PHI (4-2)
+  Spread: nan
+  ELO: CHI 1390 vs PHI 1668
+  PREDICTION: PHI wins (76.3% confidence)
+  Win Probability: CHI 23.7% | PHI 76.3%
+  Predicted Score: CHI 21.0 - PHI 21.0
+
+Sun, Nov 30, 2025 - Week 13
+HOU (2-3) @ IND (4-1)
+  Spread: nan
+  ELO: HOU 1485 vs IND 1482
+  PREDICTION: IND wins (98.7% confidence)
+  Win Probability: HOU 1.3% | IND 98.7%
+  Predicted Score: HOU 21.0 - IND 21.0
+
+Sun, Nov 30, 2025 - Week 13
+LV (1-4) @ LAC (3-2)
+  Spread: nan
+  ELO: LV 1393 vs LAC 1508
+  PREDICTION: LAC wins (97.7% confidence)
+  Win Probability: LV 2.3% | LAC 97.7%
+  Predicted Score: LV 21.0 - LAC 21.0
+
+Sun, Nov 30, 2025 - Week 13
+ARI (2-3) @ TB (4-1)
+  Spread: nan
+  ELO: ARI 1410 vs TB 1549
+  PREDICTION: TB wins (96.7% confidence)
+  Win Probability: ARI 3.3% | TB 96.7%
+  Predicted Score: ARI 21.0 - TB 21.0
+
+Sun, Nov 30, 2025 - Week 13
+JAX (4-1) @ TEN (1-4)
+  Spread: nan
+  ELO: JAX 1447 vs TEN 1356
+  PREDICTION: JAX wins (96.3% confidence)
+  Win Probability: JAX 96.3% | TEN 3.7%
+  Predicted Score: JAX 21.0 - TEN 21.0
+
+Sun, Nov 30, 2025 - Week 13
+SF (4-1) @ CLE (1-4)
+  Spread: nan
+  ELO: SF 1571 vs CLE 1420
+  PREDICTION: SF wins (91.4% confidence)
+  Win Probability: SF 91.4% | CLE 8.6%
+  Predicted Score: SF 21.0 - CLE 21.0
+
+Sun, Nov 30, 2025 - Week 13
+ATL (2-2) @ NYJ (0-5)
+  Spread: nan
+  ELO: ATL 1443 vs NYJ 1368
+  PREDICTION: ATL wins (85.4% confidence)
+  Win Probability: ATL 85.4% | NYJ 14.6%
+  Predicted Score: ATL 21.0 - NYJ 21.0
+
+Sun, Nov 30, 2025 - Week 13
+LA (3-2) @ CAR (2-3)
+  Spread: nan
+  ELO: LA 1555 vs CAR 1350
+  PREDICTION: CAR wins (78.7% confidence)
+  Win Probability: LA 21.3% | CAR 78.7%
+  Predicted Score: LA 21.0 - CAR 21.0
+
+Sun, Nov 30, 2025 - Week 13
+DEN (3-2) @ WAS (3-2)
+  Spread: nan
+  ELO: DEN 1509 vs WAS 1533
+  PREDICTION: DEN wins (74.2% confidence)
+  Win Probability: DEN 74.2% | WAS 25.8%
+  Predicted Score: DEN 21.0 - WAS 21.0
+
+Sun, Nov 30, 2025 - Week 13
+NO (1-4) @ MIA (1-4)
+  Spread: nan
+  ELO: NO 1403 vs MIA 1479
+  PREDICTION: MIA wins (58.7% confidence)
+  Win Probability: NO 41.3% | MIA 58.7%
+  Predicted Score: NO 21.0 - MIA 21.0
+
+Sun, Nov 30, 2025 - Week 13
+BUF (4-1) @ PIT (3-1)
+  Spread: nan
+  ELO: BUF 1649 vs PIT 1557
+  PREDICTION: BUF wins (56.9% confidence)
+  Win Probability: BUF 56.9% | PIT 43.1%
+  Predicted Score: BUF 21.0 - PIT 21.0
+
+Sun, Nov 30, 2025 - Week 13
+MIN (3-2) @ SEA (3-2)
+  Spread: nan
+  ELO: MIN 1580 vs SEA 1534
+  PREDICTION: SEA wins (56.3% confidence)
+  Win Probability: MIN 43.7% | SEA 56.3%
+  Predicted Score: MIN 21.0 - SEA 21.0
+
+Mon, Dec 01, 2025 - Week 13
+NYG (2-4) @ NE (3-2)
+  Spread: nan
+  ELO: NYG 1389 vs NE 1404
+  PREDICTION: NE wins (98.2% confidence)
+  Win Probability: NYG 1.8% | NE 98.2%
+  Predicted Score: NYG 21.0 - NE 21.0
+
+Thu, Dec 04, 2025 - Week 14
+DAL (2-2) @ DET (4-1)
+  Spread: nan
+  ELO: DAL 1535 vs DET 1642
+  PREDICTION: DET wins (97.8% confidence)
+  Win Probability: DAL 2.2% | DET 97.8%
+  Predicted Score: DAL 21.0 - DET 21.0
+
+Sun, Dec 07, 2025 - Week 14
+NO (1-4) @ TB (4-1)
+  Spread: nan
+  ELO: NO 1403 vs TB 1549
+  PREDICTION: TB wins (99.3% confidence)
+  Win Probability: NO 0.7% | TB 99.3%
+  Predicted Score: NO 21.0 - TB 21.0
+
+Sun, Dec 07, 2025 - Week 14
+PIT (3-1) @ BAL (1-4)
+  Spread: nan
+  ELO: PIT 1557 vs BAL 1580
+  PREDICTION: PIT wins (98.6% confidence)
+  Win Probability: PIT 98.6% | BAL 1.4%
+  Predicted Score: PIT 21.0 - BAL 21.0
+
+Sun, Dec 07, 2025 - Week 14
+CIN (2-3) @ BUF (4-1)
+  Spread: nan
+  ELO: CIN 1562 vs BUF 1649
+  PREDICTION: BUF wins (98.2% confidence)
+  Win Probability: CIN 1.8% | BUF 98.2%
+  Predicted Score: CIN 21.0 - BUF 21.0
+
+Sun, Dec 07, 2025 - Week 14
+DEN (3-2) @ LV (1-4)
+  Spread: nan
+  ELO: DEN 1509 vs LV 1393
+  PREDICTION: DEN wins (95.1% confidence)
+  Win Probability: DEN 95.1% | LV 4.9%
+  Predicted Score: DEN 21.0 - LV 21.0
+
+Sun, Dec 07, 2025 - Week 14
+SEA (3-2) @ ATL (2-2)
+  Spread: nan
+  ELO: SEA 1534 vs ATL 1443
+  PREDICTION: ATL wins (84.8% confidence)
+  Win Probability: SEA 15.2% | ATL 84.8%
+  Predicted Score: SEA 21.0 - ATL 21.0
+
+Sun, Dec 07, 2025 - Week 14
+LA (3-2) @ ARI (2-3)
+  Spread: nan
+  ELO: LA 1555 vs ARI 1410
+  PREDICTION: ARI wins (81.4% confidence)
+  Win Probability: LA 18.6% | ARI 81.4%
+  Predicted Score: LA 21.0 - ARI 21.0
+
+Sun, Dec 07, 2025 - Week 14
+CHI (2-2) @ GB (2-1)
+  Spread: nan
+  ELO: CHI 1390 vs GB 1562
+  PREDICTION: GB wins (74.7% confidence)
+  Win Probability: CHI 25.3% | GB 74.7%
+  Predicted Score: CHI 21.0 - GB 21.0
+
+Sun, Dec 07, 2025 - Week 14
+MIA (1-4) @ NYJ (0-5)
+  Spread: nan
+  ELO: MIA 1479 vs NYJ 1368
+  PREDICTION: NYJ wins (71.6% confidence)
+  Win Probability: MIA 28.4% | NYJ 71.6%
+  Predicted Score: MIA 21.0 - NYJ 21.0
+
+Sun, Dec 07, 2025 - Week 14
+TEN (1-4) @ CLE (1-4)
+  Spread: nan
+  ELO: TEN 1356 vs CLE 1420
+  PREDICTION: CLE wins (64.3% confidence)
+  Win Probability: TEN 35.7% | CLE 64.3%
+  Predicted Score: TEN 21.0 - CLE 21.0
+
+Sun, Dec 07, 2025 - Week 14
+HOU (2-3) @ KC (2-3)
+  Spread: nan
+  ELO: HOU 1485 vs KC 1685
+  PREDICTION: HOU wins (63.1% confidence)
+  Win Probability: HOU 63.1% | KC 36.9%
+  Predicted Score: HOU 21.0 - KC 21.0
+
+Sun, Dec 07, 2025 - Week 14
+IND (4-1) @ JAX (4-1)
+  Spread: nan
+  ELO: IND 1482 vs JAX 1447
+  PREDICTION: JAX wins (57.5% confidence)
+  Win Probability: IND 42.5% | JAX 57.5%
+  Predicted Score: IND 21.0 - JAX 21.0
+
+Sun, Dec 07, 2025 - Week 14
+WAS (3-2) @ MIN (3-2)
+  Spread: nan
+  ELO: WAS 1533 vs MIN 1580
+  PREDICTION: MIN wins (56.9% confidence)
+  Win Probability: WAS 43.1% | MIN 56.9%
+  Predicted Score: WAS 21.0 - MIN 21.0
+
+Mon, Dec 08, 2025 - Week 14
+PHI (4-2) @ LAC (3-2)
+  Spread: nan
+  ELO: PHI 1668 vs LAC 1508
+  PREDICTION: LAC wins (86.3% confidence)
+  Win Probability: PHI 13.7% | LAC 86.3%
+  Predicted Score: PHI 21.0 - LAC 21.0
+
+Thu, Dec 11, 2025 - Week 15
+ATL (2-2) @ TB (4-1)
+  Spread: nan
+  ELO: ATL 1443 vs TB 1549
+  PREDICTION: TB wins (96.7% confidence)
+  Win Probability: ATL 3.3% | TB 96.7%
+  Predicted Score: ATL 21.0 - TB 21.0
+
+Sun, Dec 14, 2025 - Week 15
+NYJ (0-5) @ JAX (4-1)
+  Spread: nan
+  ELO: NYJ 1368 vs JAX 1447
+  PREDICTION: JAX wins (99.6% confidence)
+  Win Probability: NYJ 0.4% | JAX 99.6%
+  Predicted Score: NYJ 21.0 - JAX 21.0
+
+Sun, Dec 14, 2025 - Week 15
+TEN (1-4) @ SF (4-1)
+  Spread: nan
+  ELO: TEN 1356 vs SF 1571
+  PREDICTION: SF wins (98.7% confidence)
+  Win Probability: TEN 1.3% | SF 98.7%
+  Predicted Score: TEN 21.0 - SF 21.0
+
+Sun, Dec 14, 2025 - Week 15
+LV (1-4) @ PHI (4-2)
+  Spread: nan
+  ELO: LV 1393 vs PHI 1668
+  PREDICTION: PHI wins (98.3% confidence)
+  Win Probability: LV 1.7% | PHI 98.3%
+  Predicted Score: LV 21.0 - PHI 21.0
+
+Sun, Dec 14, 2025 - Week 15
+CLE (1-4) @ CHI (2-2)
+  Spread: nan
+  ELO: CLE 1420 vs CHI 1390
+  PREDICTION: CHI wins (98.1% confidence)
+  Win Probability: CLE 1.9% | CHI 98.1%
+  Predicted Score: CLE 21.0 - CHI 21.0
+
+Sun, Dec 14, 2025 - Week 15
+IND (4-1) @ SEA (3-2)
+  Spread: nan
+  ELO: IND 1482 vs SEA 1534
+  PREDICTION: IND wins (97.4% confidence)
+  Win Probability: IND 97.4% | SEA 2.6%
+  Predicted Score: IND 21.0 - SEA 21.0
+
+Sun, Dec 14, 2025 - Week 15
+BAL (1-4) @ CIN (2-3)
+  Spread: nan
+  ELO: BAL 1580 vs CIN 1562
+  PREDICTION: CIN wins (96.3% confidence)
+  Win Probability: BAL 3.7% | CIN 96.3%
+  Predicted Score: BAL 21.0 - CIN 21.0
+
+Sun, Dec 14, 2025 - Week 15
+LAC (3-2) @ KC (2-3)
+  Spread: nan
+  ELO: LAC 1508 vs KC 1685
+  PREDICTION: LAC wins (92.4% confidence)
+  Win Probability: LAC 92.4% | KC 7.6%
+  Predicted Score: LAC 21.0 - KC 21.0
+
+Sun, Dec 14, 2025 - Week 15
+CAR (2-3) @ NO (1-4)
+  Spread: nan
+  ELO: CAR 1350 vs NO 1403
+  PREDICTION: CAR wins (88.5% confidence)
+  Win Probability: CAR 88.5% | NO 11.5%
+  Predicted Score: CAR 21.0 - NO 21.0
+
+Sun, Dec 14, 2025 - Week 15
+DET (4-1) @ LA (3-2)
+  Spread: nan
+  ELO: DET 1642 vs LA 1555
+  PREDICTION: DET wins (76.8% confidence)
+  Win Probability: DET 76.8% | LA 23.2%
+  Predicted Score: DET 21.0 - LA 21.0
+
+Sun, Dec 14, 2025 - Week 15
+BUF (4-1) @ NE (3-2)
+  Spread: nan
+  ELO: BUF 1649 vs NE 1404
+  PREDICTION: NE wins (75.4% confidence)
+  Win Probability: BUF 24.6% | NE 75.4%
+  Predicted Score: BUF 21.0 - NE 21.0
+
+Sun, Dec 14, 2025 - Week 15
+ARI (2-3) @ HOU (2-3)
+  Spread: nan
+  ELO: ARI 1410 vs HOU 1485
+  PREDICTION: ARI wins (63.4% confidence)
+  Win Probability: ARI 63.4% | HOU 36.6%
+  Predicted Score: ARI 21.0 - HOU 21.0
+
+Sun, Dec 14, 2025 - Week 15
+MIN (3-2) @ DAL (2-2)
+  Spread: nan
+  ELO: MIN 1580 vs DAL 1535
+  PREDICTION: MIN wins (62.7% confidence)
+  Win Probability: MIN 62.7% | DAL 37.3%
+  Predicted Score: MIN 21.0 - DAL 21.0
+
+Sun, Dec 14, 2025 - Week 15
+WAS (3-2) @ NYG (2-4)
+  Spread: nan
+  ELO: WAS 1533 vs NYG 1389
+  PREDICTION: NYG wins (62.4% confidence)
+  Win Probability: WAS 37.6% | NYG 62.4%
+  Predicted Score: WAS 21.0 - NYG 21.0
+
+Sun, Dec 14, 2025 - Week 15
+GB (2-1) @ DEN (3-2)
+  Spread: nan
+  ELO: GB 1562 vs DEN 1509
+  PREDICTION: DEN wins (62.0% confidence)
+  Win Probability: GB 38.0% | DEN 62.0%
+  Predicted Score: GB 21.0 - DEN 21.0
+
+Mon, Dec 15, 2025 - Week 15
+MIA (1-4) @ PIT (3-1)
+  Spread: nan
+  ELO: MIA 1479 vs PIT 1557
+  PREDICTION: PIT wins (99.6% confidence)
+  Win Probability: MIA 0.4% | PIT 99.6%
+  Predicted Score: MIA 21.0 - PIT 21.0
+
+Thu, Dec 18, 2025 - Week 16
+LA (3-2) @ SEA (3-2)
+  Spread: nan
+  ELO: LA 1555 vs SEA 1534
+  PREDICTION: SEA wins (56.8% confidence)
+  Win Probability: LA 43.2% | SEA 56.8%
+  Predicted Score: LA 21.0 - SEA 21.0
+
+Fri, Dec 19, 2025 - Week 16
+PHI (4-2) @ WAS (3-2)
+  Spread: nan
+  ELO: PHI 1668 vs WAS 1533
+  PREDICTION: WAS wins (91.3% confidence)
+  Win Probability: PHI 8.7% | WAS 91.3%
+  Predicted Score: PHI 21.0 - WAS 21.0
+
+Fri, Dec 19, 2025 - Week 16
+GB (2-1) @ CHI (2-2)
+  Spread: nan
+  ELO: GB 1562 vs CHI 1390
+  PREDICTION: CHI wins (59.9% confidence)
+  Win Probability: GB 40.1% | CHI 59.9%
+  Predicted Score: GB 21.0 - CHI 21.0
+
+Sun, Dec 21, 2025 - Week 16
+NE (3-2) @ BAL (1-4)
+  Spread: nan
+  ELO: NE 1404 vs BAL 1580
+  PREDICTION: NE wins (99.0% confidence)
+  Win Probability: NE 99.0% | BAL 1.0%
+  Predicted Score: NE 21.0 - BAL 21.0
+
+Sun, Dec 21, 2025 - Week 16
+JAX (4-1) @ DEN (3-2)
+  Spread: nan
+  ELO: JAX 1447 vs DEN 1509
+  PREDICTION: JAX wins (94.5% confidence)
+  Win Probability: JAX 94.5% | DEN 5.5%
+  Predicted Score: JAX 21.0 - DEN 21.0
+
+Sun, Dec 21, 2025 - Week 16
+BUF (4-1) @ CLE (1-4)
+  Spread: nan
+  ELO: BUF 1649 vs CLE 1420
+  PREDICTION: BUF wins (90.0% confidence)
+  Win Probability: BUF 90.0% | CLE 10.0%
+  Predicted Score: BUF 21.0 - CLE 21.0
+
+Sun, Dec 21, 2025 - Week 16
+LV (1-4) @ HOU (2-3)
+  Spread: nan
+  ELO: LV 1393 vs HOU 1485
+  PREDICTION: HOU wins (88.2% confidence)
+  Win Probability: LV 11.8% | HOU 88.2%
+  Predicted Score: LV 21.0 - HOU 21.0
+
+Sun, Dec 21, 2025 - Week 16
+NYJ (0-5) @ NO (1-4)
+  Spread: nan
+  ELO: NYJ 1368 vs NO 1403
+  PREDICTION: NO wins (87.5% confidence)
+  Win Probability: NYJ 12.5% | NO 87.5%
+  Predicted Score: NYJ 21.0 - NO 21.0
+
+Sun, Dec 21, 2025 - Week 16
+LAC (3-2) @ DAL (2-2)
+  Spread: nan
+  ELO: LAC 1508 vs DAL 1535
+  PREDICTION: LAC wins (82.4% confidence)
+  Win Probability: LAC 82.4% | DAL 17.6%
+  Predicted Score: LAC 21.0 - DAL 21.0
+
+Sun, Dec 21, 2025 - Week 16
+CIN (2-3) @ MIA (1-4)
+  Spread: nan
+  ELO: CIN 1562 vs MIA 1479
+  PREDICTION: CIN wins (82.1% confidence)
+  Win Probability: CIN 82.1% | MIA 17.9%
+  Predicted Score: CIN 21.0 - MIA 21.0
+
+Sun, Dec 21, 2025 - Week 16
+TB (4-1) @ CAR (2-3)
+  Spread: nan
+  ELO: TB 1549 vs CAR 1350
+  PREDICTION: TB wins (76.1% confidence)
+  Win Probability: TB 76.1% | CAR 23.9%
+  Predicted Score: TB 21.0 - CAR 21.0
+
+Sun, Dec 21, 2025 - Week 16
+PIT (3-1) @ DET (4-1)
+  Spread: nan
+  ELO: PIT 1557 vs DET 1642
+  PREDICTION: DET wins (72.1% confidence)
+  Win Probability: PIT 27.9% | DET 72.1%
+  Predicted Score: PIT 21.0 - DET 21.0
+
+Sun, Dec 21, 2025 - Week 16
+KC (2-3) @ TEN (1-4)
+  Spread: nan
+  ELO: KC 1685 vs TEN 1356
+  PREDICTION: KC wins (68.9% confidence)
+  Win Probability: KC 68.9% | TEN 31.1%
+  Predicted Score: KC 21.0 - TEN 21.0
+
+Sun, Dec 21, 2025 - Week 16
+ATL (2-2) @ ARI (2-3)
+  Spread: nan
+  ELO: ATL 1443 vs ARI 1410
+  PREDICTION: ARI wins (66.4% confidence)
+  Win Probability: ATL 33.6% | ARI 66.4%
+  Predicted Score: ATL 21.0 - ARI 21.0
+
+Sun, Dec 21, 2025 - Week 16
+MIN (3-2) @ NYG (2-4)
+  Spread: nan
+  ELO: MIN 1580 vs NYG 1389
+  PREDICTION: NYG wins (60.0% confidence)
+  Win Probability: MIN 40.0% | NYG 60.0%
+  Predicted Score: MIN 21.0 - NYG 21.0
+
+Mon, Dec 22, 2025 - Week 16
+SF (4-1) @ IND (4-1)
+  Spread: nan
+  ELO: SF 1571 vs IND 1482
+  PREDICTION: IND wins (61.1% confidence)
+  Win Probability: SF 38.9% | IND 61.1%
+  Predicted Score: SF 21.0 - IND 21.0
+
+Thu, Dec 25, 2025 - Week 17
+DEN (3-2) @ KC (2-3)
+  Spread: nan
+  ELO: DEN 1509 vs KC 1685
+  PREDICTION: DEN wins (94.2% confidence)
+  Win Probability: DEN 94.2% | KC 5.8%
+  Predicted Score: DEN 21.0 - KC 21.0
+
+Thu, Dec 25, 2025 - Week 17
+DAL (2-2) @ WAS (3-2)
+  Spread: nan
+  ELO: DAL 1535 vs WAS 1533
+  PREDICTION: WAS wins (78.9% confidence)
+  Win Probability: DAL 21.1% | WAS 78.9%
+  Predicted Score: DAL 21.0 - WAS 21.0
+
+Thu, Dec 25, 2025 - Week 17
+DET (4-1) @ MIN (3-2)
+  Spread: nan
+  ELO: DET 1642 vs MIN 1580
+  PREDICTION: DET wins (69.8% confidence)
+  Win Probability: DET 69.8% | MIN 30.2%
+  Predicted Score: DET 21.0 - MIN 21.0
+
+Sun, Dec 28, 2025 - Week 17
+BAL (1-4) @ GB (2-1)
+  Spread: nan
+  ELO: BAL 1580 vs GB 1562
+  PREDICTION: GB wins (99.4% confidence)
+  Win Probability: BAL 0.6% | GB 99.4%
+  Predicted Score: BAL 21.0 - GB 21.0
+
+Sun, Dec 28, 2025 - Week 17
+TB (4-1) @ MIA (1-4)
+  Spread: nan
+  ELO: TB 1549 vs MIA 1479
+  PREDICTION: TB wins (98.2% confidence)
+  Win Probability: TB 98.2% | MIA 1.8%
+  Predicted Score: TB 21.0 - MIA 21.0
+
+Sun, Dec 28, 2025 - Week 17
+NE (3-2) @ NYJ (0-5)
+  Spread: nan
+  ELO: NE 1404 vs NYJ 1368
+  PREDICTION: NE wins (97.8% confidence)
+  Win Probability: NE 97.8% | NYJ 2.2%
+  Predicted Score: NE 21.0 - NYJ 21.0
+
+Sun, Dec 28, 2025 - Week 17
+CHI (2-2) @ SF (4-1)
+  Spread: nan
+  ELO: CHI 1390 vs SF 1571
+  PREDICTION: SF wins (91.8% confidence)
+  Win Probability: CHI 8.2% | SF 91.8%
+  Predicted Score: CHI 21.0 - SF 21.0
+
+Sun, Dec 28, 2025 - Week 17
+PIT (3-1) @ CLE (1-4)
+  Spread: nan
+  ELO: PIT 1557 vs CLE 1420
+  PREDICTION: PIT wins (89.7% confidence)
+  Win Probability: PIT 89.7% | CLE 10.3%
+  Predicted Score: PIT 21.0 - CLE 21.0
+
+Sun, Dec 28, 2025 - Week 17
+PHI (4-2) @ BUF (4-1)
+  Spread: nan
+  ELO: PHI 1668 vs BUF 1649
+  PREDICTION: BUF wins (88.0% confidence)
+  Win Probability: PHI 12.0% | BUF 88.0%
+  Predicted Score: PHI 21.0 - BUF 21.0
+
+Sun, Dec 28, 2025 - Week 17
+HOU (2-3) @ LAC (3-2)
+  Spread: nan
+  ELO: HOU 1485 vs LAC 1508
+  PREDICTION: LAC wins (87.1% confidence)
+  Win Probability: HOU 12.9% | LAC 87.1%
+  Predicted Score: HOU 21.0 - LAC 21.0
+
+Sun, Dec 28, 2025 - Week 17
+ARI (2-3) @ CIN (2-3)
+  Spread: nan
+  ELO: ARI 1410 vs CIN 1562
+  PREDICTION: ARI wins (81.1% confidence)
+  Win Probability: ARI 81.1% | CIN 18.9%
+  Predicted Score: ARI 21.0 - CIN 21.0
+
+Sun, Dec 28, 2025 - Week 17
+SEA (3-2) @ CAR (2-3)
+  Spread: nan
+  ELO: SEA 1534 vs CAR 1350
+  PREDICTION: CAR wins (77.7% confidence)
+  Win Probability: SEA 22.3% | CAR 77.7%
+  Predicted Score: SEA 21.0 - CAR 21.0
+
+Sun, Dec 28, 2025 - Week 17
+NYG (2-4) @ LV (1-4)
+  Spread: nan
+  ELO: NYG 1389 vs LV 1393
+  PREDICTION: NYG wins (72.2% confidence)
+  Win Probability: NYG 72.2% | LV 27.8%
+  Predicted Score: NYG 21.0 - LV 21.0
+
+Sun, Dec 28, 2025 - Week 17
+NO (1-4) @ TEN (1-4)
+  Spread: nan
+  ELO: NO 1403 vs TEN 1356
+  PREDICTION: TEN wins (70.8% confidence)
+  Win Probability: NO 29.2% | TEN 70.8%
+  Predicted Score: NO 21.0 - TEN 21.0
+
+Sun, Dec 28, 2025 - Week 17
+JAX (4-1) @ IND (4-1)
+  Spread: nan
+  ELO: JAX 1447 vs IND 1482
+  PREDICTION: JAX wins (64.9% confidence)
+  Win Probability: JAX 64.9% | IND 35.1%
+  Predicted Score: JAX 21.0 - IND 21.0
+
+Mon, Dec 29, 2025 - Week 17
+LA (3-2) @ ATL (2-2)
+  Spread: nan
+  ELO: LA 1555 vs ATL 1443
+  PREDICTION: ATL wins (88.3% confidence)
+  Win Probability: LA 11.7% | ATL 88.3%
+  Predicted Score: LA 21.0 - ATL 21.0
+
+Sun, Jan 04, 2026 - Week 18
+BAL (1-4) @ PIT (3-1)
+  Spread: nan
+  ELO: BAL 1580 vs PIT 1557
+  PREDICTION: PIT wins (99.8% confidence)
+  Win Probability: BAL 0.2% | PIT 99.8%
+  Predicted Score: BAL 21.0 - PIT 21.0
+
+Sun, Jan 04, 2026 - Week 18
+MIA (1-4) @ NE (3-2)
+  Spread: nan
+  ELO: MIA 1479 vs NE 1404
+  PREDICTION: NE wins (99.5% confidence)
+  Win Probability: MIA 0.5% | NE 99.5%
+  Predicted Score: MIA 21.0 - NE 21.0
+
+Sun, Jan 04, 2026 - Week 18
+NYJ (0-5) @ BUF (4-1)
+  Spread: nan
+  ELO: NYJ 1368 vs BUF 1649
+  PREDICTION: BUF wins (99.3% confidence)
+  Win Probability: NYJ 0.7% | BUF 99.3%
+  Predicted Score: NYJ 21.0 - BUF 21.0
+
+Sun, Jan 04, 2026 - Week 18
+TEN (1-4) @ JAX (4-1)
+  Spread: nan
+  ELO: TEN 1356 vs JAX 1447
+  PREDICTION: JAX wins (98.9% confidence)
+  Win Probability: TEN 1.1% | JAX 98.9%
+  Predicted Score: TEN 21.0 - JAX 21.0
+
+Sun, Jan 04, 2026 - Week 18
+IND (4-1) @ HOU (2-3)
+  Spread: nan
+  ELO: IND 1482 vs HOU 1485
+  PREDICTION: IND wins (98.2% confidence)
+  Win Probability: IND 98.2% | HOU 1.8%
+  Predicted Score: IND 21.0 - HOU 21.0
+
+Sun, Jan 04, 2026 - Week 18
+CAR (2-3) @ TB (4-1)
+  Spread: nan
+  ELO: CAR 1350 vs TB 1549
+  PREDICTION: TB wins (95.7% confidence)
+  Win Probability: CAR 4.3% | TB 95.7%
+  Predicted Score: CAR 21.0 - TB 21.0
+
+Sun, Jan 04, 2026 - Week 18
+NO (1-4) @ ATL (2-2)
+  Spread: nan
+  ELO: NO 1403 vs ATL 1443
+  PREDICTION: ATL wins (94.7% confidence)
+  Win Probability: NO 5.3% | ATL 94.7%
+  Predicted Score: NO 21.0 - ATL 21.0
+
+Sun, Jan 04, 2026 - Week 18
+SEA (3-2) @ SF (4-1)
+  Spread: nan
+  ELO: SEA 1534 vs SF 1571
+  PREDICTION: SF wins (90.8% confidence)
+  Win Probability: SEA 9.2% | SF 90.8%
+  Predicted Score: SEA 21.0 - SF 21.0[32m2025-10-10 23:53:23.955[0m | [1mINFO    [0m | [36m__main__[0m:[36msave_predictions_to_db[0m:[36m269[0m - [1mSaving predictions to database...[0m
+Traceback (most recent call last):
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2118, in _exec_insertmany_context
+    dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~^
+        cursor,
+        ^^^^^^^
+    ...<2 lines>...
+        context,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.ProgrammingError: can't adapt type 'numpy.float32'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\src\predictions\predict_games.py", line 397, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\src\predictions\predict_games.py", line 380, in main
+    save_predictions_to_db(predictions, db)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\src\predictions\predict_games.py", line 308, in save_predictions_to_db
+    db.commit()
+    ~~~~~~~~~^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4345, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4480, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4441, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1143, in _emit_insert_statements
+    result = connection.execute(
+        statement, multiparams, execution_options=execution_options
+    )
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1844, in _execute_context
+    return self._exec_insertmany_context(dialect, context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2126, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e,
+        ^^
+    ...<4 lines>...
+        is_sub_exec=True,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2118, in _exec_insertmany_context
+    dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~^
+        cursor,
+        ^^^^^^^
+    ...<2 lines>...
+        context,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\goten\OneDrive\Desktop\NFL Prediction Model\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.ProgrammingError) can't adapt type 'numpy.float32'
+[SQL: INSERT INTO predictions (game_id, model_version, predicted_home_score, predicted_away_score, predicted_winner, win_probability, predicted_spread, predicted_total, confidence_score, is_correct, created_at, predicted_at) SELECT p0::INTEGER, p1::VARCHAR ... 58425 characters truncated ... 8, p9, p10, p11, sen_counter) ORDER BY sen_counter RETURNING predictions.id, predictions.id AS id__1]
+[parameters: {'predicted_total__0': None, 'win_probability__0': np.float32(0.9695682), 'model_version__0': 'XGBoost_v1', 'predicted_spread__0': None, 'predicted_at__0': datetime.datetime(2025, 10, 10, 23, 53, 23, 972201), 'predicted_winner__0': None, 'created_at__0': datetime.datetime(2025, 10, 11, 5, 53, 24, 670838), 'predicted_home_score__0': 23.8, 'is_correct__0': None, 'confidence_score__0': np.float32(0.9695682), 'predicted_away_score__0': 18.2, 'game_id__0': 1226, 'predicted_total__1': None, 'win_probability__1': np.float32(0.55039114), 'model_version__1': 'XGBoost_v1', 'predicted_spread__1': None, 'predicted_at__1': datetime.datetime(2025, 10, 10, 23, 53, 23, 975700), 'predicted_winner__1': None, 'created_at__1': datetime.datetime(2025, 10, 11, 5, 53, 24, 670851), 'predicted_home_score__1': 23.2, 'is_correct__1': None, 'confidence_score__1': np.float32(0.55039114), 'predicted_away_score__1': 18.8, 'game_id__1': 1227, 'predicted_total__2': None, 'win_probability__2': np.float32(0.8677826), 'model_version__2': 'XGBoost_v1', 'predicted_spread__2': None, 'predicted_at__2': datetime.datetime(2025, 10, 10, 23, 53, 23, 980383), 'predicted_winner__2': None, 'created_at__2': datetime.datetime(2025, 10, 11, 5, 53, 24, 670858), 'predicted_home_score__2': 28.2, 'is_correct__2': None, 'confidence_score__2': np.float32(0.8677826), 'predicted_away_score__2': 13.8, 'game_id__2': 1228, 'predicted_total__3': None, 'win_probability__3': np.float32(0.254519), 'model_version__3': 'XGBoost_v1', 'predicted_spread__3': None, 'predicted_at__3': datetime.datetime(2025, 10, 10, 23, 53, 23, 984087), 'predicted_winner__3': None, 'created_at__3': datetime.datetime(2025, 10, 11, 5, 53, 24, 670866), 'predicted_home_score__3': 22.8, 'is_correct__3': None, 'confidence_score__3': np.float32(0.745481), 'predicted_away_score__3': 19.2, 'game_id__3': 1229, 'predicted_total__4': None, 'win_probability__4': np.float32(0.021533672) ... 2216 parameters truncated ... 'predicted_away_score__188': 21.0, 'game_id__188': 1407, 'predicted_total__189': None, 'win_probability__189': np.float32(0.6790075), 'model_version__189': 'XGBoost_v1', 'predicted_spread__189': None, 'predicted_at__189': datetime.datetime(2025, 10, 10, 23, 53, 24, 641655), 'predicted_winner__189': None, 'created_at__189': datetime.datetime(2025, 10, 11, 5, 53, 24, 672084), 'predicted_home_score__189': 21.0, 'is_correct__189': None, 'confidence_score__189': np.float32(0.6790075), 'predicted_away_score__189': 21.0, 'game_id__189': 1408, 'predicted_total__190': None, 'win_probability__190': np.float32(0.99786156), 'model_version__190': 'XGBoost_v1', 'predicted_spread__190': None, 'predicted_at__190': datetime.datetime(2025, 10, 10, 23, 53, 24, 644598), 'predicted_winner__190': None, 'created_at__190': datetime.datetime(2025, 10, 11, 5, 53, 24, 672090), 'predicted_home_score__190': 21.0, 'is_correct__190': None, 'confidence_score__190': np.float32(0.99786156), 'predicted_away_score__190': 21.0, 'game_id__190': 1409, 'predicted_total__191': None, 'win_probability__191': np.float32(0.9082522), 'model_version__191': 'XGBoost_v1', 'predicted_spread__191': None, 'predicted_at__191': datetime.datetime(2025, 10, 10, 23, 53, 24, 650330), 'predicted_winner__191': None, 'created_at__191': datetime.datetime(2025, 10, 11, 5, 53, 24, 672097), 'predicted_home_score__191': 21.0, 'is_correct__191': None, 'confidence_score__191': np.float32(0.9082522), 'predicted_away_score__191': 21.0, 'game_id__191': 1410, 'predicted_total__192': None, 'win_probability__192': np.float32(0.9566002), 'model_version__192': 'XGBoost_v1', 'predicted_spread__192': None, 'predicted_at__192': datetime.datetime(2025, 10, 10, 23, 53, 24, 653676), 'predicted_winner__192': None, 'created_at__192': datetime.datetime(2025, 10, 11, 5, 53, 24, 672103), 'predicted_home_score__192': 21.0, 'is_correct__192': None, 'confidence_score__192': np.float32(0.9566002), 'predicted_away_score__192': 21.0, 'game_id__192': 1411}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+
+Sun, Jan 04, 2026 - Week 18
+ARI (2-3) @ LA (3-2)
+  Spread: nan
+  ELO: ARI 1410 vs LA 1555
+  PREDICTION: LA wins (81.0% confidence)
+  Win Probability: ARI 19.0% | LA 81.0%
+  Predicted Score: ARI 21.0 - LA 21.0
+
+Sun, Jan 04, 2026 - Week 18
+DAL (2-2) @ NYG (2-4)
+  Spread: nan
+  ELO: DAL 1535 vs NYG 1389
+  PREDICTION: NYG wins (77.6% confidence)
+  Win Probability: DAL 22.4% | NYG 77.6%
+  Predicted Score: DAL 21.0 - NYG 21.0
+
+Sun, Jan 04, 2026 - Week 18
+KC (2-3) @ LV (1-4)
+  Spread: nan
+  ELO: KC 1685 vs LV 1393
+  PREDICTION: KC wins (72.2% confidence)
+  Win Probability: KC 72.2% | LV 27.8%
+  Predicted Score: KC 21.0 - LV 21.0
+
+Sun, Jan 04, 2026 - Week 18
+DET (4-1) @ CHI (2-2)
+  Spread: nan
+  ELO: DET 1642 vs CHI 1390
+  PREDICTION: DET wins (70.2% confidence)
+  Win Probability: DET 70.2% | CHI 29.8%
+  Predicted Score: DET 21.0 - CHI 21.0
+
+Sun, Jan 04, 2026 - Week 18
+WAS (3-2) @ PHI (4-2)
+  Spread: nan
+  ELO: WAS 1533 vs PHI 1668
+  PREDICTION: PHI wins (67.9% confidence)
+  Win Probability: WAS 32.1% | PHI 67.9%
+  Predicted Score: WAS 21.0 - PHI 21.0
+
+Sun, Jan 04, 2026 - Week 18
+CLE (1-4) @ CIN (2-3)
+  Spread: nan
+  ELO: CLE 1420 vs CIN 1562
+  PREDICTION: CIN wins (62.8% confidence)
+  Win Probability: CLE 37.2% | CIN 62.8%
+  Predicted Score: CLE 21.0 - CIN 21.0
+
+Sun, Jan 04, 2026 - Week 18
+GB (2-1) @ MIN (3-2)
+  Spread: nan
+  ELO: GB 1562 vs MIN 1580
+  PREDICTION: GB wins (59.7% confidence)
+  Win Probability: GB 59.7% | MIN 40.3%
+  Predicted Score: GB 21.0 - MIN 21.0
+
+Sun, Jan 04, 2026 - Week 18
+LAC (3-2) @ DEN (3-2)
+  Spread: nan
+  ELO: LAC 1508 vs DEN 1509
+  PREDICTION: LAC wins (51.5% confidence)
+  Win Probability: LAC 51.5% | DEN 48.5%
+  Predicted Score: LAC 21.0 - DEN 21.0
+
+========================================================================================================================
+Total predictions: 193
+Average confidence: 83.2%
+========================================================================================================================
+

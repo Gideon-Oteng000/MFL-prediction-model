@@ -1,0 +1,14 @@
+away_team,away_spread,home_team,home_spread,recommendation,confidence
+MIN,3.0,LAC,-3.0,MIN (+3.0),52.8%
+GB,-3.0,PIT,3.0,GB (-3.0),52.8%
+DAL,3.5,DEN,-3.5,DAL (+3.5),52.0%
+TEN,14.5,IND,-14.5,IND (-14.5),50.7%
+MIA,7.5,ATL,-7.5,MIA (+7.5),52.8%
+CHI,7.0,BAL,-7.0,CHI (+7.0),52.8%
+BUF,-7.5,CAR,7.5,BUF (-7.5),52.8%
+NYJ,7.0,CIN,-7.0,CIN (-7.0),50.7%
+SF,-1.5,HOU,1.5,SF (-1.5),52.8%
+CLE,7.5,NE,-7.5,CLE (+7.5),52.8%
+NYG,7.5,PHI,-7.5,PHI (-7.5),50.7%
+TB,-5.5,NO,5.5,TB (-5.5),52.8%
+WAS,-4.5,KC,4.5,WAS (-4.5),52.8%

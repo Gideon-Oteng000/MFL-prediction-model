@@ -1,0 +1,125 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "date": "2025-10-12 04:01:29",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9897330595482546,
+      "test_accuracy": 0.639344262295082,
+      "features_used": 41,
+      "training_samples": 974,
+      "model_file": "models/model_v1_XGBoost.pkl",
+      "notes": "Weekly update - 1218 total games, 2025 latest season",
+      "timestamp": 1760263289.481582
+    },
+    {
+      "version": 2,
+      "date": "2025-10-12 06:02:04",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9897330595482546,
+      "test_accuracy": 0.639344262295082,
+      "features_used": 41,
+      "training_samples": 974,
+      "model_file": "models/model_v2_XGBoost.pkl",
+      "notes": "Weekly update - 1218 total games, 2025 latest season",
+      "timestamp": 1760270524.504099
+    },
+    {
+      "version": 3,
+      "date": "2025-10-12 09:14:29",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9887063655030801,
+      "test_accuracy": 0.6434426229508197,
+      "features_used": 49,
+      "training_samples": 974,
+      "model_file": "models/model_v3_XGBoost.pkl",
+      "notes": "Weekly update - 1218 total games, 2025 latest season",
+      "timestamp": 1760282069.829308
+    },
+    {
+      "version": 4,
+      "date": "2025-10-12 09:26:03",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9887063655030801,
+      "test_accuracy": 0.6434426229508197,
+      "features_used": 49,
+      "training_samples": 974,
+      "model_file": "models/model_v4_XGBoost.pkl",
+      "notes": "Weekly update - 1218 total games, 2025 latest season",
+      "timestamp": 1760282763.005875
+    },
+    {
+      "version": 5,
+      "date": "2025-10-12 10:36:08",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.997946611909651,
+      "test_accuracy": 0.6147540983606558,
+      "features_used": 61,
+      "training_samples": 974,
+      "model_file": "models/model_v5_XGBoost.pkl",
+      "notes": "Weekly update - 1218 total games, 2025 latest season",
+      "timestamp": 1760286968.946416
+    },
+    {
+      "version": 6,
+      "date": "2025-10-12 18:50:55",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9989827060020345,
+      "test_accuracy": 0.6544715447154471,
+      "features_used": 61,
+      "training_samples": 983,
+      "model_file": "models/model_v6_XGBoost.pkl",
+      "notes": "Weekly update - 1229 total games, 2025 latest season",
+      "timestamp": 1760316655.538114
+    },
+    {
+      "version": 7,
+      "date": "2025-10-14 09:27:07",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9979695431472081,
+      "test_accuracy": 0.6356275303643725,
+      "features_used": 61,
+      "training_samples": 985,
+      "model_file": "models/model_v7_XGBoost.pkl",
+      "notes": "Weekly update - 1232 total games, 2025 latest season",
+      "timestamp": 1760455627.685449
+    },
+    {
+      "version": 8,
+      "date": "2025-10-17 01:15:31",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9979695431472081,
+      "test_accuracy": 0.6639676113360324,
+      "features_used": 64,
+      "training_samples": 985,
+      "model_file": "models/model_v8_XGBoost.pkl",
+      "notes": "Weekly update - 1232 total games, 2025 latest season",
+      "timestamp": 1760685331.926127
+    },
+    {
+      "version": 9,
+      "date": "2025-10-18 16:29:48",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9979716024340771,
+      "test_accuracy": 0.6477732793522267,
+      "features_used": 64,
+      "training_samples": 986,
+      "model_file": "models/model_v9_XGBoost.pkl",
+      "notes": "Weekly update - 1233 total games, 2025 latest season",
+      "timestamp": 1760826588.039418
+    },
+    {
+      "version": 10,
+      "date": "2025-10-19 02:54:50",
+      "model_type": "XGBoost",
+      "train_accuracy": 0.9979716024340771,
+      "test_accuracy": 0.6477732793522267,
+      "features_used": 64,
+      "training_samples": 986,
+      "model_file": "models/model_v10_XGBoost.pkl",
+      "notes": "Weekly update - 1233 total games, 2025 latest season",
+      "timestamp": 1760864090.079225
+    }
+  ],
+  "current_version": 10
+}
